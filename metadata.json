@@ -1,0 +1,10 @@
+{
+  "name": "CONTROL DE MISIÓN v2.4",
+  "description": "Control de Misión Calculadora Científica para Cohetes de Agua de Alta Precisión",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --animate-fade-in-up: fade-in-up 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Custom styles for high-end look */
+body {
+  background-color: #050b18;
+  color: #e2e8f0;
+  font-family: var(--font-sans);
+}
+
+/* Twinkling star animation */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1.3); }
+}
+
+/* Shooting star animation */
+@keyframes shooting-star {
+  0% {
+    transform: translate(0, 0) rotate(-45deg) scale(0);
+    opacity: 0;
+  }
+  1% {
+    opacity: 1;
+  }
+  15% {
+    transform: translate(-300px, 300px) rotate(-45deg) scale(1.5);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(-300px, 300px) rotate(-45deg) scale(0);
+    opacity: 0;
+  }
+}
+
+/* Comet animation */
+@keyframes comet {
+  0% {
+    transform: translate(-200px, -100px) rotate(12deg) scale(0.4);
+    opacity: 0;
+  }
+  5% {
+    opacity: 0.7;
+  }
+  40% {
+    opacity: 0.7;
+    transform: translate(120vw, 40vh) rotate(12deg) scale(1);
+  }
+  45%, 100% {
+    transform: translate(120vw, 40vh) rotate(12deg) scale(1);
+    opacity: 0;
+  }
+}
+
+.animate-twinkle-slow {
+  animation: twinkle 4s infinite ease-in-out;
+}
+.animate-twinkle-normal {
+  animation: twinkle 2.5s infinite ease-in-out;
+}
+.animate-twinkle-fast {
+  animation: twinkle 1.5s infinite ease-in-out;
+}
+
+.animate-shooting-1 {
+  animation: shooting-star 9s infinite ease-in-out;
+}
+.animate-shooting-2 {
+  animation: shooting-star 14s infinite ease-in-out;
+  animation-delay: 3s;
+}
+.animate-shooting-3 {
+  animation: shooting-star 19s infinite ease-in-out;
+  animation-delay: 7s;
+}
+
+.animate-comet {
+  animation: comet 30s infinite linear;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
