@@ -481,7 +481,7 @@ export default function App() {
                 </h1>
               </div>
               <p className="text-blue-400 text-xs font-semibold uppercase tracking-wider">
-                Control de Misión Calculadora Científica para Cohetes de Agua de Alta Precisión
+                Simulador Científico de Alta Precisión para Cohetes Propulsados con Agua 
               </p>
             </div>
           </div>
